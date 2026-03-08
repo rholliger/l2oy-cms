@@ -19,10 +19,10 @@ export default defineConfig([
   },
   {
     name: 'Development',
-    title: 'l2oy-cms - Dev',
-    basePath: '/development',
+    title: 'l2oy-cms - Stage',
+    basePath: '/stage',
     projectId: 't7m67vu1',
-    dataset: 'development',
+    dataset: 'stage',
     plugins: [
       deskTool(),
       codeInput(),

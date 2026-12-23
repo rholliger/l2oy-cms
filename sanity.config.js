@@ -1,6 +1,6 @@
 // sanity.config.js
 import { defineConfig } from 'sanity'
-import { deskTool } from 'sanity/desk'
+import { structureTool } from 'sanity/structure'
 import { codeInput } from '@sanity/code-input'
 import { visionTool } from '@sanity/vision'
 import schemas from './schemas/schema'
@@ -12,7 +12,7 @@ export default defineConfig([
     basePath: '/production',
     projectId: 't7m67vu1',
     dataset: 'production',
-    plugins: [deskTool(), codeInput()],
+    plugins: [structureTool(), codeInput()],
     schema: {
       types: schemas,
     },
@@ -24,7 +24,7 @@ export default defineConfig([
     projectId: 't7m67vu1',
     dataset: 'stage',
     plugins: [
-      deskTool(),
+      structureTool(),
       codeInput(),
       visionTool({ defaultApiVersion: '2022-10-21' }),
     ],

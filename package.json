@@ -1,7 +1,7 @@
 {
   "name": "l2oycms",
   "private": true,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "",
   "main": "package.json",
   "author": "Roy Holliger <roy@holliger.email>",
@@ -15,16 +15,18 @@
     "sanity"
   ],
   "dependencies": {
-    "@sanity/code-input": "^5.0.0",
-    "@sanity/vision": "^3.65.1",
-    "prop-types": "^15.8.1",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "sanity": "^3.65.1",
-    "styled-components": "^6.1.13"
+    "@sanity/code-input": "^8.0.3",
+    "@sanity/vision": "^7.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
-    "prettier": "3.1.0"
+    "prettier": "3.10.3"
   },
-  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
+  "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e",
+  "engines": {
+    "node": ">=24.11"
+  }
 }

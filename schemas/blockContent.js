@@ -48,7 +48,10 @@ export default {
                 title: 'URL',
                 name: 'href',
                 type: 'url',
-                validation: false,
+                description:
+                  'Web address, or mailto:name@example.com for email',
+                validation: (Rule) =>
+                  Rule.uri({ scheme: ['http', 'https', 'mailto'] }),
               },
             ],
           },
